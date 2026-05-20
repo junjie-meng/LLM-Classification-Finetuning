@@ -1,0 +1,20 @@
+# Data and model artifacts
+train.csv
+test.csv
+sample_submission.csv
+*.safetensors
+*.bin
+*.pt
+*.pth
+best_model/
+checkpoint*/
+baseline_output*/
+
+# Python/cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Local OS/editor files
+.DS_Store
+.env
